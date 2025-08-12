@@ -1,6 +1,6 @@
 # ASP.NET FormsAuth Cookie Decrypter
 
-Alat za dekripciju **ASP.NET FormsAuthentication** cookieja (naš se zove tipično `.ASPXFORMSAUTH`)
+Alat za dekripciju **ASP.NET FormsAuthentication** cookie (naš se zove tipično `.ASPXFORMSAUTH`)
 
 Skripta radi sljedeće:
 
